@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kalkulator Zakat</string>
+    <string name="headline">Kalkulator zakat maal (2,5%). Nisab = 85 gram emas.</string>
+    <string name="wealth_hint">Total harta</string>
+    <string name="gold_hint">Harga emas per gram</string>
+    <string name="calculate">Hitung Zakat</string>
+    <string name="nisab_fmt">Nisab: %1$s</string>
+    <string name="zakat_due_fmt">Zakat wajib: %1$s</string>
+    <string name="below_nisab">Harta belum mencapai nisab — belum wajib zakat.</string>
+    <string name="ad_label">Iklan</string>
+    <string name="privacy_title">Kebijakan Privasi</string>
+    <string name="privacy_body">Zakat Calc melakukan semua perhitungan secara lokal di perangkat. Tidak ada data keuangan yang diunggah atau disimpan di server.
+\n\nAplikasi ini menampilkan iklan dari Google AdMob.
+\n\nKebijakan Privasi Google: https://policies.google.com/privacy
+\n\nKontak: crowja@live.com</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ZakatCalc" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#166534</item>
+        <item name="colorPrimaryDark">#14532D</item>
+        <item name="colorAccent">#22C55E</item>
+    </style>
+</resources>

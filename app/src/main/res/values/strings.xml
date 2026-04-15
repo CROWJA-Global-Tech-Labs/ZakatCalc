@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Zakat Calc</string>
+    <string name="headline">Zakat maal calculator (2.5%). Nisab = 85 g of gold.</string>
+    <string name="wealth_hint">Total wealth</string>
+    <string name="gold_hint">Gold price per gram (defaults if blank)</string>
+    <string name="calculate">Calculate Zakat</string>
+    <string name="nisab_fmt">Nisab: %1$s</string>
+    <string name="zakat_due_fmt">Zakat due: %1$s</string>
+    <string name="below_nisab">Wealth is below nisab — no zakat due.</string>
+    <string name="ad_label">Ad</string>
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_body">Zakat Calc performs all calculations locally on your device. No personal financial data is uploaded or stored remotely.
+\n\nThis app shows ads via Google AdMob. Google and its advertising partners may collect anonymous data for ad personalization per their policies.
+\n\nGoogle Privacy Policy: https://policies.google.com/privacy
+\n\nContact: crowja@live.com</string>
+</resources>
