@@ -1,16 +1,31 @@
 <resources>
     <string name="app_name">Kalkulator Zakat</string>
-    <string name="headline">Kalkulator zakat maal (2,5%). Nisab = 85 gram emas.</string>
-    <string name="wealth_hint">Total harta</string>
-    <string name="gold_hint">Harga emas per gram</string>
-    <string name="calculate">Hitung Zakat</string>
-    <string name="nisab_fmt">Nisab: %1$s</string>
-    <string name="zakat_due_fmt">Zakat wajib: %1$s</string>
+    <string name="headline">Kalkulator zakat maal multi-aset (2,5%).</string>
+    <string name="your_assets">Aset kamu</string>
+    <string name="asset_cash">Uang tunai</string>
+    <string name="asset_cash_hint">Total tunai</string>
+    <string name="asset_savings">Tabungan / bank</string>
+    <string name="asset_savings_hint">Saldo rekening</string>
+    <string name="asset_gold">Emas</string>
+    <string name="asset_receivables">Piutang (yang dipinjamkan)</string>
+    <string name="asset_receivables_hint">Diharapkan dikembalikan</string>
+    <string name="grams">Gram</string>
+    <string name="gold_price_per_gram">Harga per gram</string>
+    <string name="zakat_due_label">Zakat wajib</string>
+    <string name="total_wealth_label">Total harta</string>
+    <string name="nisab_label">Nisab (85 g emas)</string>
     <string name="below_nisab">Harta belum mencapai nisab — belum wajib zakat.</string>
+    <string name="above_nisab">Harta sudah mencapai nisab — wajib zakat.</string>
+    <string name="calculate">Hitung Zakat</string>
+    <string name="nisab_note">Nisab = 85 g × harga emas per gram. Zakat = 2,5% dari total harta jika harta ≥ nisab. Haul (1 tahun hijriah) diasumsikan terpenuhi.</string>
+    <string name="asset_investments">Investasi (saham, reksadana)</string>
+    <string name="asset_investments_hint">Nilai pasar</string>
+    <string name="breakdown_label">Rincian aset</string>
+    <string name="breakdown_pct">%1$s — %2$s (%3$.1f%%)</string>
     <string name="ad_label">Iklan</string>
     <string name="privacy_title">Kebijakan Privasi</string>
-    <string name="privacy_body">Zakat Calc melakukan semua perhitungan secara lokal di perangkat. Tidak ada data keuangan yang diunggah atau disimpan di server.
+    <string name="privacy_body">Zakat Calc melakukan semua perhitungan secara lokal di perangkat. Tidak ada data keuangan yang diunggah.
 \n\nAplikasi ini menampilkan iklan dari Google AdMob.
 \n\nKebijakan Privasi Google: https://policies.google.com/privacy
-\n\nKontak: crowja@live.com</string>
+</string>
 </resources>

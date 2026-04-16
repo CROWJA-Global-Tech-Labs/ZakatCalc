@@ -1,16 +1,31 @@
 <resources>
     <string name="app_name">Zakat Calc</string>
-    <string name="headline">Zakat maal calculator (2.5%). Nisab = 85 g of gold.</string>
-    <string name="wealth_hint">Total wealth</string>
-    <string name="gold_hint">Gold price per gram (defaults if blank)</string>
+    <string name="headline">Multi-asset zakat maal calculator (2.5%).</string>
+    <string name="your_assets">Your assets</string>
+    <string name="asset_cash">Cash on hand</string>
+    <string name="asset_cash_hint">Cash total</string>
+    <string name="asset_savings">Savings / bank</string>
+    <string name="asset_savings_hint">Bank balance</string>
+    <string name="asset_gold">Gold holdings</string>
+    <string name="asset_receivables">Receivables (loans owed to you)</string>
+    <string name="asset_receivables_hint">Expected to be returned</string>
+    <string name="grams">Grams</string>
+    <string name="gold_price_per_gram">Price per gram</string>
+    <string name="zakat_due_label">Zakat due</string>
+    <string name="total_wealth_label">Total wealth</string>
+    <string name="nisab_label">Nisab (85 g gold)</string>
+    <string name="below_nisab">Wealth is below nisab — no zakat due yet.</string>
+    <string name="above_nisab">You have reached nisab — zakat is due.</string>
     <string name="calculate">Calculate Zakat</string>
-    <string name="nisab_fmt">Nisab: %1$s</string>
-    <string name="zakat_due_fmt">Zakat due: %1$s</string>
-    <string name="below_nisab">Wealth is below nisab — no zakat due.</string>
+    <string name="nisab_note">Nisab = 85 g × gold price per gram. Zakat = 2.5% of total wealth when wealth ≥ nisab. Haul (1 lunar year) assumed met.</string>
+    <string name="asset_investments">Investments (stocks, funds)</string>
+    <string name="asset_investments_hint">Market value</string>
+    <string name="breakdown_label">Asset breakdown</string>
+    <string name="breakdown_pct">%1$s — %2$s (%3$.1f%%)</string>
     <string name="ad_label">Ad</string>
     <string name="privacy_title">Privacy Policy</string>
-    <string name="privacy_body">Zakat Calc performs all calculations locally on your device. No personal financial data is uploaded or stored remotely.
-\n\nThis app shows ads via Google AdMob. Google and its advertising partners may collect anonymous data for ad personalization per their policies.
+    <string name="privacy_body">Zakat Calc performs all calculations locally on your device. No financial data is uploaded.
+\n\nThis app shows ads via Google AdMob.
 \n\nGoogle Privacy Policy: https://policies.google.com/privacy
-\n\nContact: crowja@live.com</string>
+</string>
 </resources>
